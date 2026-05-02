@@ -1,0 +1,25 @@
+{
+  "name": "zwisch",
+  "module": "src/index.tsx",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.tsx",
+    "start": "bun run src/index.tsx",
+    "seed": "bun run src/seed.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.2.2",
+    "@opentui/react": "^0.2.2",
+    "chess.js": "^1.4.0",
+    "fzstd": "^0.1.1",
+    "react": "^19.2.5"
+  }
+}
